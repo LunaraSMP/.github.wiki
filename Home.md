@@ -23,8 +23,58 @@ Here is a list of the main mods required, and that are included in the Modrinth 
 ### Modpack Download:
 The official modpack is not released yet, but we will post here when it does get released.
 
+## Ranks + Perks
 
+### 1. **Meteorite**
+- Access to **/kit starter** with essential tools and items
+- Ability to set 2 homes
+- Can list up to **5 items** in the Auction House (`/ah`)
 
+### 2. **Stardust Citizen**
+- Access to **/kit explorer** with enhanced tools
+- Ability to use color in chat
+- Can list up to **7 items** in the Auction House (`/ah`)
+- Access to **1 personal /warp**
 
+### 3. **Aurora Artisan**
+- Access to **/kit builder** with building materials
+- Can list up to **9 items** in the Auction House (`/ah`)
 
+### 4. **Nebula Merchant**
+- Access to **/kit trader** with rare items for trading
+- Can list up to **11 items** in the Auction House (`/ah`)
+- Access to **2 personal /warps**
 
+### 5. **Cosmic Explorer**
+- **/fly** in safe zones (spawn, hub areas)
+- Set 4 homes
+- Can list up to **13 items** in the Auction House (`/ah`)
+
+### 6. **Eclipse Knight**
+- **/heal** command with a cooldown
+- Access to **/kit warrior** with enhanced gear
+- Ability to create and lead player teams or factions
+- Can list up to **15 items** in the Auction House (`/ah`)
+- Access to **3 personal /warps**
+
+### 7. **Moonlit Sage**
+- Access to **/kit sage** with enchanted tools and armor
+- **Night vision** effect in dark areas
+- Access to an exclusive **secret room** or area in spawn
+- Can list up to **17 items** in the Auction House (`/ah`)
+
+### 8. **Starlight Champion**
+- **/fly** command in all non-combat areas
+- Can list up to **19 items** in the Auction House (`/ah`)
+- Access to **4 personal /warps**
+
+### 9. **Celestial Guardian**
+- Access to **/kit guardian** with powerful enchanted gear
+- **Temporary buffs** (strength, resistance) in combat zones
+- Can list up to **22 items** in the Auction House (`/ah`)
+
+### 10. **Lunar Emperor**
+- Access to **/kit emperor** with legendary items
+- **Personal celestial island** with exclusive resources and building materials
+- Can list up to **25 items** in the Auction House (`/ah`)
+- Access to **5 personal /warps**
